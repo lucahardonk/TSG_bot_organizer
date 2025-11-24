@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  tsg_bot:
+    build: .
+    container_name: tsg_bot
+
+    env_file:
+      - .env
+
+    volumes:
+      - ./static:/app/static
+
+    ports:
+      - "${BOT_PORT}:6000"
+
+    restart: unless-stopped

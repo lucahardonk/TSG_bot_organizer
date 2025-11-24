@@ -1,0 +1,57 @@
+# ==========================
+#  Python
+# ==========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+.env
+
+# ==========================
+#  Secrets & Environment
+# ==========================
+.env
+.env.*
+
+# ==========================
+#  Docker
+# ==========================
+*.tar
+*.tar.gz
+*.img
+*.log
+docker-nas.yaml        # Optional: local NAS config, not needed on GitHub
+tsg_bot_image.tar      # <-- THIS must not be pushed
+
+# ==========================
+#  Build & cache
+# ==========================
+build/
+cache/
+dist/
+
+# ==========================
+#  Project files
+# ==========================
+static/*.json
+static/*.db
+static/tmp/
+static/uploads/
+# If you want memes.json tracked, remove this line ↑
+
+# ==========================
+#  IDE / Editor files
+# ==========================
+.vscode/
+.idea/
+*.iml
+
+# ==========================
+#  OS junk
+# ==========================
+.DS_Store
+Thumbs.db

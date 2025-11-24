@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  tsg_bot:
+    build: .
+    container_name: tsg_bot
+    restart: unless-stopped
+
+    env_file:
+      - .env
+
+    volumes:
+      - ./static:/app/static  # keep memes.json & uploaded stuff editable
+
+    ports:
+      - "${BOT_PORT}:6000"   # optional, for future HTTP endpoints
