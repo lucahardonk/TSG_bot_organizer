@@ -15,7 +15,6 @@ venv/
 #  Secrets & Environment
 # ==========================
 .env
-.env.*
 
 # ==========================
 #  Docker
