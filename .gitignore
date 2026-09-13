@@ -34,14 +34,6 @@ build/
 cache/
 dist/
 
-# ==========================
-#  Project files
-# ==========================
-static/*.json
-static/*.db
-static/tmp/
-static/uploads/
-# If you want memes.json tracked, remove this line ↑
 
 # ==========================
 #  IDE / Editor files
